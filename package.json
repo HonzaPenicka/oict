@@ -15,7 +15,7 @@
     "express": "^4.22.3",
     "express-basic-auth": "^1.2.1",
     "leaflet": "^1.9.4",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-leaflet": "^4.2.1",
